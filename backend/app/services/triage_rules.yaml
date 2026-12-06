@@ -1,0 +1,20 @@
+# Triage rules -- edit freely, no code change needed.
+# These are checked in Python BEFORE the LLM sees the question, so the model
+# cannot talk its way past them.
+
+urgent_keywords:
+  - breathless
+  - breathlessness
+  - shortness of breath
+  - cannot breathe
+  - can't breathe
+  - chest pain
+  - coughing blood
+  - coughing up blood
+  - hemoptysis
+  - fainting
+  - unconscious
+  - blue lips
+
+fever_urgent_c: 39.5      # at or above -> urgent
+max_self_care_days: 21    # symptoms lasting longer -> see a clinician
